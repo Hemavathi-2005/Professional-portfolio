@@ -1,0 +1,15 @@
+{
+  "name": "hemavathi-thurupati-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "student",
+    "artificial-intelligence",
+    "web-development"
+  ]
+}
